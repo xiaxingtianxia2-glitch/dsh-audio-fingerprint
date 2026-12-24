@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Audio fingerprint recognition",
+    "description": "Identify songs in local audio or video with the recognize_audio tool. It extracts a segment, suppresses centered vocals with L−R, builds an acoustic fingerprint locally and queries Shazam's unofficial client endpoint. Set verify=true for a second adjacent-segment check. Requires FFmpeg and Python shazamio-core. Only fingerprints and request metadata leave this device; the endpoint may change or throttle."
+  }
+}
