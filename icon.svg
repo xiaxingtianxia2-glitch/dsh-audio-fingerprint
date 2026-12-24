@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="dshAudioFpInk" x1="8" y1="8" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a9d91"/>
+      <stop offset="1" stop-color="#286789"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#dshAudioFpInk)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5 20.5C6.8 13.3 11.5 8 18 8s11.2 5.3 12.5 12.5"/>
+    <path d="M9.5 22.2c.8-4.7 3.9-8.7 8.5-8.7s7.7 4 8.5 8.7"/>
+    <path d="M13.7 23.7c.4-2.5 1.8-4.8 4.3-4.8s3.9 2.3 4.3 4.8"/>
+    <path d="M7.3 25c1.9 4.2 5.6 6.4 10.7 6.4s8.8-2.2 10.7-6.4"/>
+    <path d="M18 24.2v5.2"/>
+  </g>
+</svg>
