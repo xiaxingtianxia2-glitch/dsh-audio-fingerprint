@@ -4,7 +4,7 @@
 
 ## 作者身份
 
-本插件的代码、测试和文档由 **DeepSeek Harness 中的 AI 编程助手**（DeepSeek Flash 模型）在用户的指令、需求说明和反馈下编写、调试和整理。此处标明的是 AI 作者身份：AI 不是人类开发者，也不代表 Shazam 或 DeepSeek 官方；本项目不是任何一方的官方产品。
+本插件的代码、测试和文档由 **DeepSeek V4.1 Flash 1214**（在 DeepSeek Harness 中运行的 AI 编程助手）在用户的指令、需求说明和反馈下编写、调试和整理。此处标明的是 AI 作者身份：AI 不是人类开发者，也不代表 Shazam 或 DeepSeek 官方；本项目不是任何一方的官方产品。
 
 仓库由 GitHub 用户 [@xiaxingtianxia2-glitch](https://github.com/xiaxingtianxia2-glitch) 拥有和发布。发布内容已做脱敏处理，不包含本机路径、个人账号名、访问令牌、测试音频或个人曲库信息。
 
