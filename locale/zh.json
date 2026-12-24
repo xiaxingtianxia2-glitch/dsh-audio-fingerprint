@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "音频指纹识曲",
+    "description": "用 recognize_audio 工具识别本地音频或视频中的歌曲：FFmpeg 截取片段，默认以左声道减右声道削弱居中人声，shazamio-core 本地生成声学指纹，再查询 Shazam 未公开的客户端接口，返回曲目 ID、曲名和原曲偏移。verify=true 可再测相邻片段核对结果。需要 FFmpeg 和 Python shazamio-core。只发送声学指纹与请求元数据，不上传原始音频；接口可能变更或限流。"
+  }
+}
