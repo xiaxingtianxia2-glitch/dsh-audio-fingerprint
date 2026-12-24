@@ -1,0 +1,4 @@
+# dsh-audio-fingerprint: registers the recognize_audio tool.
+- insert:
+    - id: dsh-audio-fingerprint
+      name: dsh-audio-fingerprint
